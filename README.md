@@ -2,6 +2,24 @@
 
 A responsive business intelligence demonstration built with React, Vite and Recharts. The workspace presents financial performance, sales activity and calculated insights using fictional reporting data.
 
+## Screenshots
+
+### Desktop overview
+
+![AAsis desktop overview](image/desktop/Screenshot%202026-12-23%20181118.png)
+
+### Transactions and business insights
+
+![AAsis transactions and insights](image/desktop/Screenshot%202026-12-23%20181150.png)
+
+### Analytics
+
+![AAsis analytics view](image/desktop/Screenshot%202026-12-23%20181213.png)
+
+### Mobile overview
+
+<img src="image/mobile-v/Screenshot%202026-12-23%20182110.png" alt="AAsis mobile overview" width="320">
+
 ## Features
 
 - Overview with revenue, net profit, orders and new-customer metrics
@@ -43,3 +61,4 @@ This independent demonstration explores financial calculations, interactive visu
 ## Copyright
 
 © 2026 Bakarr. All rights reserved. See LICENSE for usage terms. Third-party components retain their respective licences.
+
