@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, CalendarDays,
-  ChartNoAxesCombined, ChevronDown, CircleDollarSign, ClipboardList, Download,
+  ChartNoAxesCombined, ChevronDown, PoundSterling, ClipboardList, Download,
   LayoutDashboard, Menu, Package, Search, Sparkles, TrendingUp, Users, Wallet, X,
 } from 'lucide-react'
 import {
@@ -193,7 +193,7 @@ function Insights({ records, total }) {
     <div className="insight-list">
       <div className="insight"><span className="insight-icon indigo"><TrendingUp size={18} /></span>
         <div><strong>Strongest month</strong><p>{best.label} led revenue at {currency(best.revenue)}.</p></div></div>
-      <div className="insight"><span className="insight-icon mint"><CircleDollarSign size={18} /></span>
+      <div className="insight"><span className="insight-icon mint"><PoundSterling size={18} /></span>
         <div><strong>Profit margin</strong><p>{percent(total.margin)} of revenue remained after expenses.</p></div></div>
       <div className="insight"><span className="insight-icon amber"><Wallet size={18} /></span>
         <div><strong>Expense share</strong><p>Operating expenses accounted for {percent(expenseRatio)} of revenue.</p></div></div>
@@ -250,7 +250,7 @@ function App() {
   const navigate = (next) => { setPage(next); setMenuOpen(false); setSearch(''); window.scrollTo({ top: 0, behavior: 'smooth' }) }
   const overview = page === 'Overview' || page === 'Analytics'
   const metrics = [
-    { title: 'Total revenue', field: 'revenue', value: currency(total.revenue), icon: CircleDollarSign, tone: 'blue', colour: '#8096ff' },
+    { title: 'Total revenue', field: 'revenue', value: currency(total.revenue), icon: PoundSterling, tone: 'blue', colour: '#8096ff' },
     { title: 'Net profit', field: 'profit', value: currency(total.profit), icon: TrendingUp, tone: 'purple', colour: '#b394ff' },
     { title: 'Total orders', field: 'orders', value: number(total.orders), icon: ClipboardList, tone: 'teal', colour: '#62c6b2' },
     { title: 'New customers', field: 'customers', value: number(total.customers), icon: Users, tone: 'amber', colour: '#e4af65' },
@@ -310,6 +310,7 @@ function App() {
   </div>
 }
 export default App
+
 
 
 
