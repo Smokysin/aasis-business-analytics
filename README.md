@@ -39,3 +39,7 @@ The monthly records are aggregate demonstration figures for 2025 and 2026. The t
 
 This independent demonstration explores financial calculations, interactive visualisations and responsive business reporting. All names and figures are fictional.
 
+
+## Copyright
+
+© 2026 Bakarr. All rights reserved. See LICENSE for usage terms. Third-party components retain their respective licences.
