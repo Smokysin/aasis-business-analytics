@@ -1,16 +1,41 @@
-# React + Vite
+# AAsis Business Analytics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive business intelligence demonstration built with React, Vite and Recharts. The workspace presents financial performance, sales activity and calculated insights using fictional reporting data.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Overview with revenue, net profit, orders and new-customer metrics
+- Reporting periods of 3, 6 and 12 months with comparisons against the preceding period
+- Interactive revenue and expense charts and monthly order volumes
+- Searchable transaction sample with status indicators
+- Analytics, sales, customer and product views
+- Responsive navigation and a print-friendly report
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install Node.js and npm, then open a terminal in the project folder.
 
-## Expanding the ESLint configuration
+~~~powershell
+npm install
+npm run dev
+~~~
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open http://localhost:4500/ in your browser.
+
+## Project checks
+
+~~~powershell
+npm run lint
+npm run build
+~~~
+
+## Implementation
+
+React manages navigation, reporting periods and search. Recharts renders the interactive charts, Lucide React supplies icons, and CSS handles responsive and print layouts. The fictional records and calculation helpers are in src/data.js.
+
+The monthly records are aggregate demonstration figures for 2025 and 2026. The transaction table is a smaller illustrative sample and does not represent every order. Net profit is revenue less expenses. Profit margin is net profit divided by revenue. New customers are summed across the selected months.
+
+## Portfolio notes
+
+This independent demonstration explores financial calculations, interactive visualisations and responsive business reporting. All names and figures are fictional.
+

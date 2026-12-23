@@ -1,0 +1,69 @@
+/* Low-glare workspace palette. Screen styles leave the print report light. */
+@media screen {
+  :root {
+    color: #e1e7f3;
+    background: #151d2d;
+    color-scheme: dark;
+  }
+  .main { background: #151d2d; }
+  .topbar { background: #1b2537; border-color: #303c51; }
+  .crumb { color: #a3b0c6; }
+  .crumb strong { color: #e1e7f3; }
+  .crumb-divider { color: #75839a; }
+  .search, .period-control {
+    background: #222d41; border-color: #37445b; color: #a9b7ce;
+  }
+  .search input, .period-control select { color: #e1e7f3; }
+  .search input::placeholder { color: #a1aec4; }
+  .search kbd { background: #303c52; border-color: #44516a; color: #bdc8db; }
+  .demo-badge, .report-range, .report-range svg { color: #aab7cd; }
+  .demo-badge i { background: #57c4a5; box-shadow: 0 0 0 3px #25483f; }
+  .menu-button { color: #c2cce0; }
+  .eyebrow { color: #aaa1ff; }
+  .eyebrow span { background: #988dff; }
+  .page-heading h1, .metric-value, .panel-title h2, .peak-value { color: #e8edf8; }
+  .page-heading p, .panel-title p, .legend span, .peak-value span,
+  .chart-caption, .insight p, .comparison, footer { color: #a7b4ca; }
+  .metric-card, .panel {
+    background: #222c3f; border-color: #344158;
+    box-shadow: 0 3px 10px #090e181f;
+  }
+  .metric-card:hover { box-shadow: 0 7px 18px #090e183d; }
+  .metric-heading { color: #bdc9dd; }
+  .blue .metric-icon, .insight-icon.indigo, .panel-icon {
+    background: #303b60; color: #a7b4ff;
+  }
+  .purple .metric-icon, .panel-icon.violet {
+    background: #3b3159; color: #c5aaff;
+  }
+  .teal .metric-icon, .insight-icon.mint { background: #23463f; color: #83d9bf; }
+  .amber .metric-icon, .insight-icon.amber { background: #493b2b; color: #edbf7e; }
+  .delta { background: #23463e; color: #8ee0bd; }
+  .delta.down { background: #4a3037; color: #ffb1ad; }
+  .export-button { background: #685ee0; border-color: #8177f1; color: #fff; }
+  .export-button:hover { background: #756be9; }
+  .link-button { background: #34335a; color: #c4bdff; }
+  .link-button:hover { background: #41416e; }
+  .revenue-dot, .caption-dot { background: #9a8fff; }
+  .expense-dot { background: #a0b0c9; }
+  .chart-caption, .insight, td { border-color: #344158; }
+  .chart-tooltip {
+    background: #29354b; border-color: #45536c; color: #e3eaf7;
+    box-shadow: 0 5px 20px #0b112b66;
+  }
+  th { background: #2a354a; color: #b1bed3; }
+  td { color: #b4c0d5; }
+  tbody tr:hover { background: #29354b; }
+  .customer strong, .amount, .insight strong, .directory-item strong { color: #e0e7f4; }
+  .customer small, .empty, .directory-item > span:not(.insight-icon) { color: #a5b2c8; }
+  .shade-0 { background: #313e65; color: #b4c2ff; }
+  .shade-1 { background: #403357; color: #d2b5ff; }
+  .shade-2 { background: #25453e; color: #92dcc3; }
+  .shade-3 { background: #483b2c; color: #f0c48a; }
+  .status.completed { background: #23463e; color: #8ee0bd; }
+  .status.pending { background: #493b2b; color: #f3c57d; }
+  .status.cancelled { background: #4a3039; color: #ffb0b6; }
+  .directory-item { border-color: #3a475e; }
+  .directory-item b { color: #b6adff; }
+}
+
