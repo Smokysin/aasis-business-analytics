@@ -43,9 +43,21 @@ Open http://localhost:4500/ in your browser.
 ## Project checks
 
 ~~~powershell
+npm test
 npm run lint
 npm run build
 ~~~
+
+## Live demo
+
+The GitHub Pages workflow runs the calculation tests and lint checks, builds the
+dashboard, and publishes it from the main branch.
+
+To publish, open the repository's Settings, then Pages. Under Build and
+deployment, select GitHub Actions as the source. Push the workflow to main or
+run "Publish dashboard to GitHub Pages" from the Actions tab.
+
+Once the deployment succeeds, open https://smokysin.github.io/aasis-business-analytics/
 
 ## Implementation
 
@@ -61,4 +73,5 @@ This independent demonstration explores financial calculations, interactive visu
 ## Copyright
 
 © 2026 Bakarr. All rights reserved. See LICENSE for usage terms. Third-party components retain their respective licences.
+
 
